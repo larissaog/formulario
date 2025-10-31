@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+#name{
+    margin-bottom: 20px;
+    color: white;
+
+}
+
+#mensag{
+    color: white;
+}
+
+
+.geral{
+     display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+
+}
+
+.title{
+    
+    
+
+}
+.button{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.button-form{
+    margin-top: 20px;
+    width: 300px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: rgb(150, 94, 150);
+    color: white;
+    transition: 2s;
+   
+}
+
+.button-form:hover{
+    background-color: rgb(163, 163, 163);
+    transform: translateY(-5px);
+
+}
+
+
+form{
+   border: 1px solid black;
+   width: 450px;
+   height: 300px;
+   padding-top: 30px;
+   padding-left: 80px;
+   border-radius: 20px;
+   background-color:rgb(163, 163, 163) ;
+}
+
+/* parte do header */
+
+.p-header{
+color: white;
+transform: translateY(15px);
+}
+
+.img-text{
+    display: flex;
+    gap: 10px;
+    margin-right: 30px;
+}
+
+nav{
+    display: flex;
+    justify-content: end;
+}
+
+header{
+    background-color: black;
+    height: 50px;
+    width: 100%;
+}
+
+
